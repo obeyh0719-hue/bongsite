@@ -8,11 +8,41 @@ li {
   list-style: none;
 }
 
-img, iframe {
+img,
+iframe {
   vertical-align: top;
 }
 
 /*상단*/
+header {
+  position: fixed;
+  top: 0;
+  left: 0;
+  padding: 0 2%;
+  width: 96%;
+  height: 80px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 100;
+  -webkit-backdrop-filter: blur(10px);
+          backdrop-filter: blur(10px);
+  box-shadow: 0 2px 5px #000;
+}
+
+#gnb #menu {
+  display: flex;
+  gap: 30px;
+}
+#gnb #menu li {
+  font-size: 18px;
+  font-weight: 600;
+  cursor: pointer;
+}
+#gnb #menu li:hover {
+  color: #f00;
+}
+
 /*중앙*/
 #wrap {
   width: 100%;
